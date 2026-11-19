@@ -1,0 +1,201 @@
+{
+  "patches": 25,
+  "parcels_all": 886,
+  "splits": {
+    "train": 363,
+    "validation": 110,
+    "test": 377
+  },
+  "excluded_test_fragments": 17,
+  "classes": {
+    "1": "Meadow",
+    "2": "Soft winter wheat",
+    "3": "Corn",
+    "4": "Winter barley",
+    "5": "Winter rapeseed",
+    "8": "Grapevine",
+    "9": "Beet",
+    "11": "Winter durum wheat",
+    "12": "Fruits, vegetables, flowers",
+    "13": "Potatoes",
+    "14": "Leguminous fodder",
+    "16": "Orchard"
+  },
+  "models": {
+    "Majority class": {
+      "validation_macro_f1": 0.0,
+      "test_macro_f1": 0.011522633744855966,
+      "test_accuracy": 0.07427055702917772
+    },
+    "Single-date forest": {
+      "validation_macro_f1": 0.1929951690821256,
+      "test_macro_f1": 0.10769472046525262,
+      "test_accuracy": 0.1830238726790451
+    },
+    "Multi-season forest": {
+      "validation_macro_f1": 0.30105363984674327,
+      "test_macro_f1": 0.30568371701801916,
+      "test_accuracy": 0.583554376657825
+    },
+    "LightGBM": {
+      "validation_macro_f1": 0.2801079734219269,
+      "test_macro_f1": 0.27662976832679226,
+      "test_accuracy": 0.5464190981432361
+    }
+  },
+  "selected_on_validation": "Multi-season forest",
+  "heldout_area": {
+    "Meadow": {
+      "reference_ha": 260.53000000000003,
+      "predicted_ha": 208.45000000000002
+    },
+    "Soft winter wheat": {
+      "reference_ha": 174.72,
+      "predicted_ha": 162.83
+    },
+    "Corn": {
+      "reference_ha": 213.78,
+      "predicted_ha": 184.26
+    },
+    "Winter barley": {
+      "reference_ha": 20.14,
+      "predicted_ha": 18.45
+    },
+    "Winter rapeseed": {
+      "reference_ha": 36.79,
+      "predicted_ha": 106.83
+    },
+    "Grapevine": {
+      "reference_ha": 16.85,
+      "predicted_ha": 27.27
+    },
+    "Beet": {
+      "reference_ha": 20.490000000000002,
+      "predicted_ha": 2.9
+    },
+    "Winter durum wheat": {
+      "reference_ha": 0.53,
+      "predicted_ha": 1.6600000000000001
+    },
+    "Fruits, vegetables, flowers": {
+      "reference_ha": 25.42,
+      "predicted_ha": 44.45
+    },
+    "Potatoes": {
+      "reference_ha": 9.24,
+      "predicted_ha": 9.23
+    },
+    "Leguminous fodder": {
+      "reference_ha": 6.8100000000000005,
+      "predicted_ha": 24.32
+    },
+    "Orchard": {
+      "reference_ha": 12.75,
+      "predicted_ha": 7.4
+    }
+  },
+  "heldout_class_metrics": {
+    "Meadow": {
+      "precision": 0.8166666666666667,
+      "recall": 0.6621621621621622,
+      "f1-score": 0.7313432835820896,
+      "support": 148.0
+    },
+    "Soft winter wheat": {
+      "precision": 0.5189873417721519,
+      "recall": 0.7321428571428571,
+      "f1-score": 0.6074074074074074,
+      "support": 56.0
+    },
+    "Corn": {
+      "precision": 0.8260869565217391,
+      "recall": 0.6785714285714286,
+      "f1-score": 0.7450980392156863,
+      "support": 84.0
+    },
+    "Winter barley": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 12.0
+    },
+    "Winter rapeseed": {
+      "precision": 0.2727272727272727,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.41379310344827586,
+      "support": 7.0
+    },
+    "Grapevine": {
+      "precision": 0.25925925925925924,
+      "recall": 0.25,
+      "f1-score": 0.2545454545454545,
+      "support": 28.0
+    },
+    "Beet": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 6.0
+    },
+    "Winter durum wheat": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "Fruits, vegetables, flowers": {
+      "precision": 0.4,
+      "recall": 0.5333333333333333,
+      "f1-score": 0.45714285714285713,
+      "support": 15.0
+    },
+    "Potatoes": {
+      "precision": 0.3333333333333333,
+      "recall": 0.4,
+      "f1-score": 0.36363636363636365,
+      "support": 5.0
+    },
+    "Leguminous fodder": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 5.0
+    },
+    "Orchard": {
+      "precision": 0.09090909090909091,
+      "recall": 0.1,
+      "f1-score": 0.09523809523809523,
+      "support": 10.0
+    },
+    "accuracy": 0.583554376657825,
+    "macro avg": {
+      "precision": 0.29316416009912616,
+      "recall": 0.3511127198627198,
+      "f1-score": 0.30568371701801916,
+      "support": 377.0
+    },
+    "weighted avg": {
+      "precision": 0.6288206098085969,
+      "recall": 0.583554376657825,
+      "f1-score": 0.5954731728334165,
+      "support": 377.0
+    }
+  },
+  "shap_importance_forest": {
+    "spring_ndvi": 0.02337231010452214,
+    "summer_ndvi": 0.023066244158447508,
+    "spring_swir": 0.022269883868149567,
+    "winter_ndvi": 0.019429097010846018,
+    "spring_red": 0.01917421086368771,
+    "spring_ndmi": 0.015447179174412658,
+    "summer_red": 0.014746897463539365,
+    "summer_swir": 0.0114851522461113,
+    "winter_ndmi": 0.010870588290259648,
+    "summer_ndmi": 0.010527099281147567,
+    "spring_nir": 0.00808997452558575,
+    "winter_swir": 0.005634476203410629,
+    "winter_red": 0.005575859319936931,
+    "summer_nir": 0.005115221053692734,
+    "winter_nir": 0.0035611025609383205
+  }
+}
